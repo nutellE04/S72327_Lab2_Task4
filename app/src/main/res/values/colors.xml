@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surfaceVariant">#d3d3d3</color>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+</resources>
